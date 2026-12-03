@@ -13,6 +13,6 @@
 }
 
 .progress-ring .progress-ring-value {
-    stroke: $looks-secondary;
+    stroke: $robokidz-primary;
     stroke-linecap: round;
 }

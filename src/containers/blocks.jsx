@@ -656,8 +656,8 @@ Blocks.defaultOptions = {
     },
     grid: {
         spacing: 40,
-        length: 2,
-        colour: '#ddd'
+        length: 3,
+        colour: '#000000'
     },
     comments: true,
     collapse: false,

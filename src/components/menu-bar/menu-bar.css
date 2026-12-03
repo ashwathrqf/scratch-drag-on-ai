@@ -24,11 +24,11 @@
         but fixes [FFx + Safari] [resize window down + scroll to the right] bug.
         width: 100%;
     */
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: $menu-bar-standard-font-size;
-    font-weight: bold;
-    background-color: $looks-secondary;
-    color: $ui-white;
+    font-family: "1M PLUS", sans-serif;
+    font-size: 0.8rem/*$menu-bar-standard-font-size*/;
+    font-weight: 540;
+    background-color: $robokidz-primary;
+    color: rgb(30,30,30);
 }
 
 .main-menu {
@@ -43,7 +43,7 @@
     opacity: 0;
 }
 .scratch-logo {
-    height:  1.6rem;
+    height:  4.7rem;
     vertical-align: middle;
 }
 
@@ -53,19 +53,21 @@
 
 .menu-bar-item {
     display: flex;
-    padding: 0 0.25rem;
+    padding: 0.45rem 0.85rem;
     text-decoration: none;
-    color: $ui-white;
+    color: rgb(30,30,30);
     user-select: none;
     align-self: center;
     position: relative;
     align-items: center;
     white-space: nowrap;
-    height: $menu-bar-height;
 }
 
 .menu-bar-item.hoverable {
     cursor: pointer;
+    border: 1.8px solid rgb(30,30,30);
+    border-radius: 100rem;
+    padding: 0.45rem 0.85rem;
 }
 
 .menu-bar-item.active,
@@ -91,16 +93,19 @@
 
 .file-group .menu-bar-item {
     margin: 0 .25rem;
-    padding: 0 0.75rem;
+    padding: 0.45rem 0.75rem;
 }
 
 .menu-bar-menu {
-    margin-top: $menu-bar-height;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 0.25rem;
     z-index: $z-index-menu-bar;
 }
 
 .feedback-link {
-    color: $looks-secondary;
+    color: $robokidz-primary;
     text-decoration: none;
 }
 

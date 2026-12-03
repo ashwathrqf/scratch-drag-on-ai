@@ -53,7 +53,7 @@
 }
 
 .option-card:hover {
-    border: 2px solid $looks-secondary;
+    border: 2px solid $robokidz-primary;
     box-shadow: 0px 0px 0px 4px $looks-transparent;
 }
 
@@ -92,8 +92,8 @@
 }
 
 .button-row button.ok-button {
-    background: $looks-secondary;
-    border: $looks-secondary;
+    background: $robokidz-primary;
+    border: $robokidz-primary;
     color: white;
 }
 

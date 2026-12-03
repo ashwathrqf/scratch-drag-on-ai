@@ -24,7 +24,7 @@
 .body {
     padding: 1rem 1.5rem;
     border-radius: 0.5rem;
-    background: $looks-secondary;
+    background: $robokidz-primary;
 }
 
 .label {
@@ -47,7 +47,7 @@
     padding: 0.75rem 1rem;
     border-radius: 2rem;
     border: 1px solid $ui-black-transparent;
-    color: $looks-secondary;
+    color: $robokidz-primary;
     background: $ui-white;
     font-weight: 600;
     font-size: 0.85rem;
