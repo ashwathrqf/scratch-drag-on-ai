@@ -8,9 +8,9 @@
     height: $menu-bar-height;
     opacity: 0;
     user-select: none;
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "1M PLUS", sans-serif
     font-size: .875rem;
-    color: $text-primary;
+    color: black;
     background: $ui-white;
 }
 
