@@ -60,6 +60,16 @@ const baseConfig = new ScratchWebpackConfigBuilder(
                 force: true
             },
             {
+                from: 'src/lib/custom-blocks-media',
+                to: 'static/blocks-media/default',
+                force: true
+            },
+            {
+                from: 'src/lib/custom-blocks-media',
+                to: 'static/blocks-media/high-contrast',
+                force: true
+            },
+            {
                 context: 'node_modules/scratch-vm/dist/web',
                 from: 'extension-worker.{js,js.map}',
                 noErrorOnMissing: true
